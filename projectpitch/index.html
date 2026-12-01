@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeoHub – Mindmap</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+  <style>
+    :root {
+      --r-background-color: #111827;
+      --r-main-color: #f3f4f6;
+      --r-heading-color: #ffe66d;
+      --r-link-color: #7dd3fc;
+    }
+    .reveal { font-family: Arial, sans-serif; }
+    .reveal h1, .reveal h2, .reveal h3 { text-transform: none; }
+    .reveal h1 { font-size: 2.4em; }
+    .reveal h2 { color: #ffe66d; }
+    .reveal p, .reveal li { font-size: .82em; }
+    .reveal .subtitle { color: #cbd5e1; font-size: 1.05em; }
+    .reveal .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      text-align: left;
+      margin-top: 24px;
+    }
+    .reveal .panel {
+      background: #1f2a40;
+      border: 1px solid #40506e;
+      border-radius: 16px;
+      padding: 18px 22px;
+    }
+    .reveal .panel h3 { color: #7dd3fc; margin: 0 0 10px; font-size: .9em; }
+    .reveal .panel ul { margin: 0; }
+    .reveal .panel li { margin: 7px 0; }
+    .reveal .pill {
+      display: inline-block; background: #283852; border-radius: 20px;
+      padding: 7px 14px; margin: 5px; font-size: .55em;
+    }
+    .reveal .small { color: #cbd5e1; font-size: .6em; }
+    .reveal .center-list { list-style: none; margin: 25px auto; }
+    .reveal .center-list li { margin: 14px 0; }
+    @media (max-width: 700px) {
+      .reveal .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+    <section>
+      <p class="pill">Projektvorstellung</p>
+      <h1>LeoHub</h1>
+      <p class="subtitle">Eine Plattform, die den Schulalltag einfacher und übersichtlicher macht.</p>
+      <p class="small">Ideen und Funktionen aus der Mindmap</p>
+    </section>
+
+    <section>
+      <h2>Was ist LeoHub?</h2>
+      <p>LeoHub bündelt wichtige Funktionen für Schülerinnen und Schüler an einem Ort.</p>
+      <div>
+        <span class="pill">Abgaben</span><span class="pill">Notifications</span>
+        <span class="pill">Streaks</span><span class="pill">Chat</span>
+        <span class="pill">Leaderboard</span><span class="pill">Ränge</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Notifications</h2>
+      <div class="grid">
+        <div class="panel"><h3>Lern-Erinnerungen</h3><p>Erinnerung, wenn man das Lernen vergisst.</p></div>
+        <div class="panel"><h3>Abgabefristen</h3><p>Erinnerung vor wichtigen Abgabeterminen.</p></div>
+        <div class="panel"><h3>Persönliche Lernzeiten</h3><p>Eigene Lernzeiten festlegen.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Abgaben</h2>
+      <p>Abgaben aus verschiedenen Plattformen sollen an einer Stelle gesammelt werden.</p>
+      <div class="grid">
+        <div class="panel"><h3>Plattformen</h3><ul><li>Moodle</li><li>GitHub</li><li>Teams</li></ul></div>
+        <div class="panel"><h3>Eigene Seite</h3><p>Eine eigene Seite für alle Abgaben und deren Überblick.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Streaks</h2>
+      <div class="grid">
+        <div class="panel"><h3>Streak Feuer</h3><p>Eine sichtbare Anzeige für eine laufende Lernserie.</p></div>
+        <div class="panel"><h3>Streak Haustier</h3><p>Ein virtuelles Haustier als zusätzliche Motivation.</p></div>
+        <div class="panel"><h3>Belohnungen</h3><p>Belohnungen für lange Streaks.</p></div>
+        <div class="panel"><h3>Notifications</h3><p>Benachrichtigungen rund um die Streaks.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Chat</h2>
+      <div class="grid">
+        <div class="panel"><h3>Gemeinsamer Klassenchat</h3><p>Ein Chat für die ganze Klasse.</p></div>
+        <div class="panel"><h3>Gemeinsamer Kalender</h3><p>Ein Kalender für wichtige Klassentermine.</p></div>
+        <div class="panel"><h3>Gruppenchats</h3><p>Gruppenchats für einzelne Fächer.</p></div>
+        <div class="panel"><h3>Benachrichtigungen</h3><p>Notifications bei Tests und Hausübungen.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Leaderboard</h2>
+      <div class="grid">
+        <div class="panel"><h3>Vergleich</h3><p>Vergleich mit anderen Schülerinnen und Schülern.</p></div>
+        <div class="panel"><h3>Belohnungen</h3><p>Belohnungen für die Besten.</p></div>
+        <div class="panel"><h3>Rankings</h3><p>Wochen- und Monatsranking.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ränge</h2>
+      <p>Durch Aktivität und gute Platzierungen kann man verschiedene Ränge erreichen.</p>
+      <div style="margin:30px 0">
+        <span class="pill">Bronze</span>
+        <span class="pill">Gold</span>
+        <span class="pill">Diamant</span>
+      </div>
+      <p>Ein Aufstieg ist durch eine hohe Platzierung im Leaderboard möglich.</p>
+      <p class="small">Am Ende der Saison gibt es einen Rangreset.</p>
+    </section>
+
+    <section>
+      <h2>Zusammenfassung</h2>
+      <p>LeoHub verbindet Organisation, Kommunikation und Motivation in einer Plattform.</p>
+      <p class="subtitle">Weniger den Überblick verlieren – den Schulalltag gemeinsam organisieren.</p>
+    </section>
+
+    <section>
+      <h2>Danke!</h2>
+      <p class="subtitle">Fragen?</p>
+    </section>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    slideNumber: true,
+    transition: "slide",
+    controls: true,
+    progress: true
+  });
+</script>
+</body>
+</html>
