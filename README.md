@@ -44,4 +44,4 @@ Unsere bisherige Projektplanung ist in folgender Mindmap dargestellt:
 ![LeoHub Mindmap](mindmap.png)
 ## 7. Project pitch
 
-Link zur reveal.js project pitch: https://2627-3chif-wmc-syp-projects.github.io/LeoHub/#/8
+Link zur reveal.js project pitch: https://2627-3chif-wmc-syp-projects.github.io/LeoHub/
