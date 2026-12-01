@@ -1,47 +1,48 @@
 # LeoHub
 
-## 1. Projektbeschreibung
+## 1. Project Description
 
-LeoHub ist eine geplante Plattform, die Schüler im Schulalltag unterstützen soll. Ziel ist es, verschiedene schulbezogene Bereiche an einem zentralen Ort zusammenzuführen und die Organisation des Schulalltags zu erleichtern.
+LeoHub is a planned platform designed to support students in their everyday school life. Its goal is to bring various school-related areas together in one central location and simplify the organization of the school day.
 
-Dabei stehen vor allem Organisation, Kommunikation und Motivation im Mittelpunkt.
+The main focus is on organization, communication, and motivation.
 
-## 2. Ausgangssituation
+## 2. Initial Situation
 
-Im Schulalltag müssen Schüler viele verschiedene Aufgaben, Termine und Informationen im Blick behalten. Diese sind häufig auf unterschiedliche Plattformen und Anwendungen verteilt.
+In everyday school life, students need to keep track of many different assignments, appointments, and pieces of information. These are often spread across multiple platforms and applications.
 
-LeoHub soll einen Ansatz bieten, um diese Bereiche übersichtlicher miteinander zu verbinden.
+LeoHub aims to provide an approach for connecting these areas in a clearer, more unified way.
 
-## 3. Projektziele
+## 3. Project Goals
 
-- Den Schulalltag übersichtlicher gestalten.
-- Die Organisation schulischer Aufgaben erleichtern.
-- Die Kommunikation zwischen Schülern verbessern.
-- Die Motivation beim Lernen fördern.
-- Eine zentrale Anlaufstelle für schulbezogene Informationen schaffen.
+- Make everyday school life more manageable.
+- Simplify the organization of school assignments.
+- Improve communication between students.
+- Promote motivation for learning.
+- Create a central resource for school-related information.
 
-## 4. Zielgruppe
+## 4. Target Audience
 
-Die Plattform richtet sich hauptsächlich an Schüler, die ihren Schulalltag einfacher organisieren und ihre schulischen Aktivitäten besser koordinieren möchten.
+The platform is primarily aimed at students who want to organize their school life more easily and coordinate their school activities more effectively.
 
-## 5. Geplante Funktionen und Bereiche
+## 5. Planned Features and Areas
 
-Die aktuelle Planung umfasst mehrere mögliche Bereiche:
+The current plan includes several possible areas:
 
-- **Organisation:** Unterstützung bei schulischen Aufgaben und Terminen.
-- **Abgaben:** Übersicht und Verwaltung schulischer Abgaben.
-- **Kommunikation:** Möglichkeiten zur Kommunikation zwischen Schülern.
-- **Motivation:** Spielerische Elemente zur Förderung regelmäßiger Lerngewohnheiten.
-- **Rangsystem:** Ein System zur Darstellung und zum Vergleich des Fortschritts.
-- **Benachrichtigungen:** Unterstützung durch Erinnerungen und Hinweise.
+- **Organization:** Support with school assignments and appointments.
+- **Submissions:** Overview and management of school submissions.
+- **Communication:** Opportunities for communication between students.
+- **Motivation:** Gamification elements that encourage regular learning habits.
+- **Ranking System:** A system for displaying and comparing progress.
+- **Notifications:** Support through reminders and notifications.
 
-Die genaue Umsetzung und der Funktionsumfang werden im Laufe der Projektentwicklung festgelegt und können sich noch verändern.
+The exact implementation and scope of features will be determined during project development and may still change.
 
-## 6. Mindmap
+## 6. Mind Map
 
-Unsere bisherige Projektplanung ist in folgender Mindmap dargestellt:
+Our current project plan is illustrated in the following mind map:
 
-![LeoHub Mindmap](mindmap.png)
-## 7. Project pitch
+![LeoHub Mind Map](mindmap.png)
 
-Link zur reveal.js project pitch: https://2627-3chif-wmc-syp-projects.github.io/LeoHub/
+## 7. Project Pitch
+
+Link to the Reveal.js project pitch: https://2627-3chif-wmc-syp-projects.github.io/LeoHub/
