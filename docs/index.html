@@ -1,152 +1,814 @@
+
 <!doctype html>
 <html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LeoHub – Mindmap</title>
+  <title>LeoHub – Project Pitch</title>
+
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+
   <style>
     :root {
-      --r-background-color: #111827;
-      --r-main-color: #f3f4f6;
-      --r-heading-color: #ffe66d;
-      --r-link-color: #7dd3fc;
+      --r-background-color: #080d19;
+      --r-main-color: #e8edf7;
+      --r-heading-color: #ffffff;
+      --r-link-color: #65e6c4;
     }
-    .reveal { font-family: Arial, sans-serif; }
-    .reveal h1, .reveal h2, .reveal h3 { text-transform: none; }
-    .reveal h1 { font-size: 2.4em; }
-    .reveal h2 { color: #ffe66d; }
-    .reveal p, .reveal li { font-size: .82em; }
-    .reveal .subtitle { color: #cbd5e1; font-size: 1.05em; }
-    .reveal .grid {
+
+    * { box-sizing: border-box; }
+
+    body {
+      background: #080d19;
+    }
+
+    .reveal {
+      font-family: Arial, sans-serif;
+      color: #e8edf7;
+    }
+
+    .reveal h1, .reveal h2, .reveal h3 {
+      text-transform: none;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .reveal h1 {
+      font-size: 3.2em;
+      background: linear-gradient(90deg, #65e6c4, #74a8ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .reveal h2 {
+      font-size: 1.8em;
+      margin-bottom: 30px;
+    }
+
+    .reveal p, .reveal li {
+      font-size: .75em;
+      line-height: 1.5;
+      color: #bdc9dc;
+    }
+
+    .reveal .slides section {
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 17px;
+      border: 1px solid #326c69;
+      border-radius: 30px;
+      color: #65e6c4;
+      font-size: .55em;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: 1em !important;
+      max-width: 750px;
+      margin: 20px auto !important;
+    }
+
+    .muted {
+      color: #77869e !important;
+      font-size: .55em !important;
+    }
+
+    .accent {
+      color: #65e6c4;
+    }
+
+    .blue {
+      color: #74a8ff;
+    }
+
+    .grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 18px;
+      margin-top: 30px;
       text-align: left;
-      margin-top: 24px;
     }
-    .reveal .panel {
-      background: #1f2a40;
-      border: 1px solid #40506e;
-      border-radius: 16px;
-      padding: 18px 22px;
+
+    .grid.three {
+      grid-template-columns: repeat(3, 1fr);
     }
-    .reveal .panel h3 { color: #7dd3fc; margin: 0 0 10px; font-size: .9em; }
-    .reveal .panel ul { margin: 0; }
-    .reveal .panel li { margin: 7px 0; }
-    .reveal .pill {
-      display: inline-block; background: #283852; border-radius: 20px;
-      padding: 7px 14px; margin: 5px; font-size: .55em;
+
+    .card {
+      background: linear-gradient(145deg, #17243a, #101a2b);
+      border: 1px solid #293d59;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 12px 35px #00000030;
     }
-    .reveal .small { color: #cbd5e1; font-size: .6em; }
-    .reveal .center-list { list-style: none; margin: 25px auto; }
-    .reveal .center-list li { margin: 14px 0; }
+
+    .card h3 {
+      color: #65e6c4;
+      font-size: .85em;
+      margin: 0 0 12px;
+    }
+
+    .card p {
+      font-size: .62em;
+      margin: 0;
+    }
+
+    .card .number {
+      color: #74a8ff;
+      font-size: 1.5em;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .problem {
+      border-color: #77404b;
+      background: linear-gradient(145deg, #2b1c2a, #171827);
+    }
+
+    .problem h3 {
+      color: #ff8995;
+    }
+
+    .solution {
+      border-color: #326c69;
+      background: linear-gradient(145deg, #12302f, #12212c);
+    }
+
+    .solution h3 {
+      color: #65e6c4;
+    }
+
+    .flow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin: 45px auto;
+      flex-wrap: wrap;
+    }
+
+    .flow-item {
+      background: #17243a;
+      border: 1px solid #36506c;
+      border-radius: 14px;
+      padding: 20px;
+      min-width: 150px;
+      font-size: .65em;
+    }
+
+    .arrow {
+      color: #65e6c4;
+      font-size: 1.5em;
+    }
+
+    .feature-label {
+      color: #74a8ff;
+      font-size: .55em;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #192b3d;
+      border: 1px solid #34516a;
+      border-radius: 30px;
+      font-size: .55em;
+      margin: 6px;
+      color: #dce8f7;
+    }
+
+    .big-text {
+      font-size: 1.35em !important;
+      font-weight: bold;
+      color: white !important;
+      max-width: 850px;
+      margin: 30px auto !important;
+    }
+
+    .divider {
+      width: 70px;
+      height: 4px;
+      background: linear-gradient(90deg, #65e6c4, #74a8ff);
+      margin: 20px auto;
+      border-radius: 5px;
+    }
+
+    .reveal .progress {
+      color: #65e6c4;
+      height: 4px;
+    }
+
+    .reveal .controls {
+      color: #65e6c4;
+    }
+
+    .reveal .slide-number {
+      color: #77869e;
+      background: transparent;
+    }
+
     @media (max-width: 700px) {
-      .reveal .grid { grid-template-columns: 1fr; }
+      .grid, .grid.three {
+        grid-template-columns: 1fr;
+      }
+
+      .reveal h1 { font-size: 2.2em; }
+      .reveal h2 { font-size: 1.4em; }
+      .card { padding: 15px; }
+    }
+
+    :root {
+      --r-background-color: #0b1020;
+      --r-main-color: #f4f4ef;
+      --r-heading-color: #f4f4ef;
+      --r-link-color: #c8f169;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 82% 18%, #1a2843 0, transparent 38%),
+        #0b1020;
+    }
+
+    .reveal {
+      color: #f4f4ef;
+      font-family: "Aptos", "Segoe UI", Arial, sans-serif;
+      font-size: 30px;
+    }
+
+    .reveal h1,
+    .reveal h2,
+    .reveal h3 {
+      color: #f4f4ef;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+    }
+
+    .reveal h1 {
+      font-size: 3.2em;
+      background: none;
+      -webkit-text-fill-color: currentColor;
+    }
+
+    .reveal h2 {
+      font-size: 2.1em;
+      margin: 0 0 24px;
+    }
+
+    .reveal p,
+    .reveal li {
+      color: #c4ccdc;
+      font-size: 0.82em;
+      line-height: 1.4;
+    }
+
+    .reveal .slides section {
+      text-align: left;
+      padding: 24px 38px;
+    }
+
+    .reveal .slides section.centered {
+      text-align: center;
+    }
+
+    .centered .divider {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .centered .subtitle {
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+
+    .tag {
+      color: #c8f169;
+      border: 0;
+      border-radius: 0;
+      font-size: 0.55em;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      margin-bottom: 22px;
+      padding: 0;
+    }
+
+    .subtitle {
+      font-size: 0.92em !important;
+      line-height: 1.45 !important;
+      margin: 18px 0 !important;
+      max-width: 800px;
+    }
+
+    .muted {
+      color: #a4afc4 !important;
+      font-size: 0.68em !important;
+    }
+
+    .accent {
+      color: #c8f169;
+    }
+
+    .blue {
+      color: #85b7ff;
+    }
+
+    .grid {
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: #141d31;
+      border: 1px solid #293650;
+      border-radius: 18px;
+      box-shadow: none;
+      padding: 24px;
+    }
+
+    .card h3 {
+      color: #c8f169;
+      font-size: 0.95em;
+      margin: 0 0 10px;
+    }
+
+    .card p {
+      color: #c4ccdc;
+      font-size: 0.74em;
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    .problem {
+      background: #211b2a;
+      border-color: #633d4a;
+    }
+
+    .problem h3 {
+      color: #ff8875;
+    }
+
+    .solution {
+      background: #18251f;
+      border-color: #465e38;
+    }
+
+    .flow {
+      gap: 18px;
+      margin: 38px 0;
+    }
+
+    .flow-item {
+      background: #141d31;
+      border: 1px solid #34425d;
+      border-radius: 16px;
+      font-size: 0.76em;
+      line-height: 1.3;
+      min-width: 165px;
+      padding: 22px;
+    }
+
+    .arrow {
+      color: #c8f169;
+    }
+
+    .feature-label {
+      color: #85b7ff;
+      font-size: 0.6em;
+    }
+
+    .pill {
+      background: #141d31;
+      border-color: #34425d;
+      font-size: 0.68em;
+    }
+
+    .big-text {
+      font-size: 1.45em !important;
+      line-height: 1.25 !important;
+      margin: 26px 0 !important;
+      max-width: 900px;
+    }
+
+    .divider {
+      background: #c8f169;
+      margin: 24px 0;
+    }
+
+    .problem-opener {
+      align-items: center;
+      display: grid !important;
+      gap: 38px;
+      grid-template-columns: 1.2fr 0.8fr;
+    }
+
+    .problem-opener h1 {
+      font-size: 3.1em;
+      margin: 0;
+    }
+
+    .problem-opener .problem-line {
+      color: #ff8875;
+    }
+
+    .problem-opener .subtitle {
+      margin-top: 28px !important;
+    }
+
+    .scatter {
+      min-height: 350px;
+      position: relative;
+    }
+
+    .scatter-item {
+      background: #151f34;
+      border: 1px solid #35435e;
+      border-radius: 15px;
+      color: #e9edf4;
+      font-size: 0.78em;
+      font-weight: 700;
+      padding: 18px 22px;
+      position: absolute;
+      white-space: nowrap;
+    }
+
+    .scatter-item:nth-child(1) { left: 3%; top: 10%; transform: rotate(-7deg); }
+    .scatter-item:nth-child(2) { right: 2%; top: 26%; transform: rotate(5deg); }
+    .scatter-item:nth-child(3) { left: 10%; top: 48%; transform: rotate(4deg); }
+    .scatter-item:nth-child(4) { right: 8%; bottom: 8%; transform: rotate(-6deg); }
+    .scatter-item:nth-child(5) {
+      background: #ff8875;
+      border: 0;
+      color: #17121c;
+      font-size: 0.72em;
+      left: 29%;
+      top: 39%;
+      transform: rotate(-3deg);
+    }
+
+    .solution-opener {
+      align-items: center;
+      display: grid !important;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+    }
+
+    .solution-mark {
+      align-items: center;
+      aspect-ratio: 1;
+      background: linear-gradient(145deg, #c8f169, #8cb546);
+      border-radius: 34px;
+      color: #101725;
+      display: flex;
+      font-size: 2.5em;
+      font-weight: 900;
+      justify-content: center;
+      letter-spacing: -0.08em;
+      margin: auto;
+      max-width: 250px;
+      transform: rotate(-5deg);
+      width: 100%;
+    }
+
+    .reveal .progress {
+      color: #c8f169;
+      height: 5px;
+    }
+
+    .reveal .controls {
+      color: #c8f169;
+    }
+
+    .reveal .slide-number {
+      color: #a4afc4;
+    }
+
+    @media (max-width: 700px) {
+      .reveal .slides section {
+        padding: 14px;
+      }
+
+      .reveal {
+        font-size: 24px;
+      }
+
+      .reveal h1 {
+        font-size: 2.4em;
+      }
+
+      .reveal h2 {
+        font-size: 1.7em;
+      }
+
+      .grid,
+      .grid.three {
+        grid-template-columns: 1fr;
+      }
+
+      .problem-opener,
+      .solution-opener {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .problem-opener h1 {
+        font-size: 2.4em;
+      }
+
+      .scatter {
+        min-height: 160px;
+      }
+
+      .solution-mark {
+        max-width: 115px;
+      }
+
+      .flow {
+        gap: 10px;
+        margin: 24px 0;
+      }
+
+      .flow-item {
+        min-width: calc(50% - 10px);
+        padding: 14px;
+      }
+
+      .card {
+        padding: 18px;
+      }
     }
   </style>
 </head>
+
 <body>
 <div class="reveal">
-  <div class="slides">
-    <section>
-      <p class="pill">Projektvorstellung</p>
-      <h1>LeoHub</h1>
-      <p class="subtitle">Eine Plattform, die den Schulalltag einfacher und übersichtlicher macht.</p>
-      <p class="small">Ideen und Funktionen aus der Mindmap</p>
-    </section>
+<div class="slides">
 
-    <section>
-      <h2>Was ist LeoHub?</h2>
-      <p>LeoHub bündelt wichtige Funktionen für Schülerinnen und Schüler an einem Ort.</p>
-      <div>
-        <span class="pill">Abgaben</span><span class="pill">Notifications</span>
-        <span class="pill">Streaks</span><span class="pill">Chat</span>
-        <span class="pill">Leaderboard</span><span class="pill">Ränge</span>
+  <!-- 1: DAS PROBLEM -->
+  <section class="problem-opener">
+    <div>
+      <div class="tag">DAS PROBLEM</div>
+      <h1>Zu viele Tools.<br><span class="problem-line">Zu wenig Überblick.</span></h1>
+      <p class="subtitle">Aufgaben, Termine und Chats sind überall verteilt.</p>
+    </div>
+    <div class="scatter" aria-label="Verstreute Schulaufgaben und Informationen">
+      <div class="scatter-item">Abgaben</div>
+      <div class="scatter-item">Klassenchat</div>
+      <div class="scatter-item">Termine</div>
+      <div class="scatter-item">Lernfortschritt</div>
+      <div class="scatter-item">Wo war das nochmal?</div>
+    </div>
+  </section>
+
+  <!-- 2: UNSERE LÖSUNG -->
+  <section class="solution-opener">
+    <div>
+      <div class="tag">UNSERE LÖSUNG</div>
+      <h2>Ein Hub.<br><span class="accent">Alles im Blick.</span></h2>
+      <p class="subtitle">
+        LeoHub soll die wichtigsten Bereiche des Schulalltags
+        an einem zentralen Ort zusammenbringen.
+      </p>
+    </div>
+    <div class="solution-mark" aria-label="LeoHub">LH</div>
+  </section>
+
+  <!-- 3: DAS KONZEPT -->
+  <section>
+    <div class="tag">DIE IDEE</div>
+    <h2>Weniger suchen.<br><span class="accent">Mehr Überblick.</span></h2>
+
+    <p class="big-text">
+      Ein zentraler Platz für das, was im Schulalltag wichtig ist.
+    </p>
+
+    <div class="flow">
+      <div class="flow-item">Aufgaben</div>
+      <div class="flow-item">Termine</div>
+      <div class="flow-item">Austausch</div>
+      <div class="flow-item">Lernfortschritt</div>
+    </div>
+
+    <p class="muted">Alles an einem Ort statt verteilt auf viele.</p>
+  </section>
+
+  <!-- 4: DIE BEREICHE -->
+  <section>
+    <div class="tag">DREI BAUSTEINE</div>
+    <h2>Was LeoHub verbindet</h2>
+
+    <div class="grid three">
+      <div class="card solution">
+        <h3>Organisation</h3>
+        <p>Aufgaben und Termine einfacher im Blick behalten.</p>
       </div>
-    </section>
 
-    <section>
-      <h2>Notifications</h2>
-      <div class="grid">
-        <div class="panel"><h3>Lern-Erinnerungen</h3><p>Erinnerung, wenn man das Lernen vergisst.</p></div>
-        <div class="panel"><h3>Abgabefristen</h3><p>Erinnerung vor wichtigen Abgabeterminen.</p></div>
-        <div class="panel"><h3>Persönliche Lernzeiten</h3><p>Eigene Lernzeiten festlegen.</p></div>
+      <div class="card solution">
+        <h3>Kommunikation</h3>
+        <p>Den Austausch mit Mitschülern leichter machen.</p>
       </div>
-    </section>
 
-    <section>
-      <h2>Abgaben</h2>
-      <p>Abgaben aus verschiedenen Plattformen sollen an einer Stelle gesammelt werden.</p>
-      <div class="grid">
-        <div class="panel"><h3>Plattformen</h3><ul><li>Moodle</li><li>GitHub</li><li>Teams</li></ul></div>
-        <div class="panel"><h3>Eigene Seite</h3><p>Eine eigene Seite für alle Abgaben und deren Überblick.</p></div>
+      <div class="card solution">
+        <h3>Motivation</h3>
+        <p>Lernen mit spielerischen Elementen fördern.</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section>
-      <h2>Streaks</h2>
-      <div class="grid">
-        <div class="panel"><h3>Streak Feuer</h3><p>Eine sichtbare Anzeige für eine laufende Lernserie.</p></div>
-        <div class="panel"><h3>Streak Haustier</h3><p>Ein virtuelles Haustier als zusätzliche Motivation.</p></div>
-        <div class="panel"><h3>Belohnungen</h3><p>Belohnungen für lange Streaks.</p></div>
-        <div class="panel"><h3>Notifications</h3><p>Benachrichtigungen rund um die Streaks.</p></div>
+  <!-- 5: WIE FUNKTIONIERT ES -->
+  <section>
+    <div class="tag">SO SOLL ES HELFEN</div>
+    <h2>Von verstreut zu übersichtlich.</h2>
+
+    <div class="flow">
+      <div class="flow-item">
+        <strong class="accent">01</strong><br><br>
+        Informationen sammeln
       </div>
-    </section>
 
-    <section>
-      <h2>Chat</h2>
-      <div class="grid">
-        <div class="panel"><h3>Gemeinsamer Klassenchat</h3><p>Ein Chat für die ganze Klasse.</p></div>
-        <div class="panel"><h3>Gemeinsamer Kalender</h3><p>Ein Kalender für wichtige Klassentermine.</p></div>
-        <div class="panel"><h3>Gruppenchats</h3><p>Gruppenchats für einzelne Fächer.</p></div>
-        <div class="panel"><h3>Benachrichtigungen</h3><p>Notifications bei Tests und Hausübungen.</p></div>
+      <div class="arrow">→</div>
+
+      <div class="flow-item">
+        <strong class="accent">02</strong><br><br>
+        Alles zentral darstellen
       </div>
-    </section>
 
-    <section>
-      <h2>Leaderboard</h2>
-      <div class="grid">
-        <div class="panel"><h3>Vergleich</h3><p>Vergleich mit anderen Schülerinnen und Schülern.</p></div>
-        <div class="panel"><h3>Belohnungen</h3><p>Belohnungen für die Besten.</p></div>
-        <div class="panel"><h3>Rankings</h3><p>Wochen- und Monatsranking.</p></div>
+      <div class="arrow">→</div>
+
+      <div class="flow-item">
+        <strong class="accent">03</strong><br><br>
+        Einfacher organisieren
       </div>
-    </section>
+    </div>
 
-    <section>
-      <h2>Ränge</h2>
-      <p>Durch Aktivität und gute Platzierungen kann man verschiedene Ränge erreichen.</p>
-      <div style="margin:30px 0">
-        <span class="pill">Bronze</span>
-        <span class="pill">Gold</span>
-        <span class="pill">Diamant</span>
+    <p class="subtitle">
+      Die genaue Umsetzung dieser Idee wird während
+      der Projektentwicklung ausgearbeitet.
+    </p>
+  </section>
+
+  <!-- 6: ORGANISATION -->
+  <section>
+    <div class="tag">GEPLANTE BEREICHE</div>
+    <h2>Schulorganisation</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Abgaben</h3>
+        <p>
+          Eine zentrale Übersicht für schulische Aufgaben
+          und mögliche Verbindungen zu bestehenden Plattformen.
+        </p>
+        <p class="muted">Moodle · GitHub · Teams</p>
       </div>
-      <p>Ein Aufstieg ist durch eine hohe Platzierung im Leaderboard möglich.</p>
-      <p class="small">Am Ende der Saison gibt es einen Rangreset.</p>
-    </section>
 
-    <section>
-      <h2>Zusammenfassung</h2>
-      <p>LeoHub verbindet Organisation, Kommunikation und Motivation in einer Plattform.</p>
-      <p class="subtitle">Weniger den Überblick verlieren – den Schulalltag gemeinsam organisieren.</p>
-    </section>
+      <div class="card">
+        <h3>Benachrichtigungen</h3>
+        <p>
+          Erinnerungen an Aufgaben, Termine und
+          persönliche Lernzeiten.
+        </p>
+      </div>
 
-    <section>
-      <h2>Danke!</h2>
-      <p class="subtitle">Fragen?</p>
-    </section>
-  </div>
+      <div class="card">
+        <h3>Kalender</h3>
+        <p>
+          Wichtige Termine und schulische Ereignisse
+          übersichtlich zusammenfassen.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Übersicht</h3>
+        <p>
+          Verschiedene schulische Informationen
+          an einem gemeinsamen Ort bündeln.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7: KOMMUNIKATION -->
+  <section>
+    <div class="tag">GEPLANTE BEREICHE</div>
+    <h2>Kommunikation</h2>
+
+    <p class="subtitle">
+      Der Austausch zwischen Mitschülern soll einfacher
+      und übersichtlicher werden.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Klassenchat</h3>
+        <p>Ein gemeinsamer Kommunikationsbereich für die Klasse.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gruppenchats</h3>
+        <p>Kommunikation in kleineren Gruppen oder einzelnen Fächern.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gemeinsamer Kalender</h3>
+        <p>Wichtige Termine und Ereignisse gemeinsam im Blick behalten.</p>
+      </div>
+
+      <div class="card">
+        <h3>Informationen</h3>
+        <p>Wichtige schulische Informationen leichter austauschen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8: MOTIVATION -->
+  <section>
+    <div class="tag">GEPLANTE BEREICHE</div>
+    <h2>Lernen mit mehr Motivation</h2>
+
+    <p class="subtitle">
+      LeoHub soll regelmäßiges Lernen durch spielerische
+      Elemente fördern.
+    </p>
+
+    <div class="grid three">
+      <div class="card">
+        <h3>Streaks</h3>
+        <p>Fortschritte und regelmäßige Lerngewohnheiten sichtbar machen.</p>
+      </div>
+
+      <div class="card">
+        <h3>Leaderboard</h3>
+        <p>Ein Überblick über Platzierungen und Lernfortschritte.</p>
+      </div>
+
+      <div class="card">
+        <h3>Ränge</h3>
+        <p>Ein mögliches Rangsystem mit verschiedenen Stufen.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:25px">
+      <span class="pill">Bronze</span>
+      <span class="pill">Gold</span>
+      <span class="pill">Diamant</span>
+    </div>
+  </section>
+
+  <!-- 9: UNSERE VISION -->
+  <section>
+    <div class="tag">UNSERE VISION</div>
+    <h2>Mehr als nur eine weitere Plattform.</h2>
+
+    <p class="big-text">
+      Wir wollen eine zentrale Anlaufstelle schaffen,
+      die Schüler bei der Organisation, Kommunikation
+      und Motivation im Schulalltag unterstützt.
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="subtitle">
+      Weniger suchen. Mehr Überblick. Besser zusammenarbeiten.
+    </p>
+  </section>
+
+  <!-- 10: ABSCHLUSS -->
+  <section class="centered">
+    <div class="tag">LEOHUB</div>
+    <h1>Einfacher lernen.</h1>
+    <h2>Gemeinsam organisieren.</h2>
+
+    <div class="divider"></div>
+
+    <p class="subtitle">Danke für eure Aufmerksamkeit!</p>
+    <p class="muted">Fragen?</p>
+  </section>
+
 </div>
+</div>
+
 <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+
 <script>
   Reveal.initialize({
     hash: true,
     slideNumber: true,
-    transition: "slide",
+    transition: "fade",
+    transitionSpeed: "fast",
     controls: true,
-    progress: true
+    progress: true,
+    center: true,
+    width: 1200,
+    height: 675
   });
 </script>
+
 </body>
 </html>
