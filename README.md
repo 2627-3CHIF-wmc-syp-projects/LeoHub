@@ -24,7 +24,13 @@ LeoHub aims to provide an approach for connecting these areas in a clearer, more
 
 The platform is primarily aimed at students who want to organize their school life more easily and coordinate their school activities more effectively.
 
-## 5. Planned Features and Areas
+## 5. Stakeholders
+
+- students
+- teachers
+- parents
+
+## 6. Planned Features and Areas
 
 The current plan includes several possible areas:
 
@@ -37,12 +43,12 @@ The current plan includes several possible areas:
 
 The exact implementation and scope of features will be determined during project development and may still change.
 
-## 6. Mind Map
+## 7. Mind Map
 
 Our current project plan is illustrated in the following mind map:
 
 ![LeoHub Mind Map](mindmap.png)
 
-## 7. Project Pitch
+## 8. Project Pitch
 
 Link to the Reveal.js project pitch: https://2627-3chif-wmc-syp-projects.github.io/LeoHub/
