@@ -4,21 +4,22 @@
 
 LeoHub is a planned platform designed to support students in their everyday school life. Its goal is to bring various school-related areas together in one central location and simplify the organization of the school day.
 
-The main focus is on organization, communication, and motivation.
+The initial focus is a personal overview of school tasks and dates, with links back to their original sources.
 
 ## 2. Initial Situation
 
-In everyday school life, students need to keep track of many different assignments, appointments, and pieces of information. These are often spread across multiple platforms and applications.
+Students may encounter information across several systems rather than in one class calendar. The HTL Leonding intranet lists services including WebUntis, Moodle, Leo Wiki, File Transfer, and student webmail. Which services a particular class uses, and for what purpose, must be confirmed with that class; tools such as GitHub or Microsoft Teams may be course-specific rather than school-wide.
 
-LeoHub aims to provide an approach for connecting these areas in a clearer, more unified way.
+The information students need to track is also more varied than a single due date: recurring activities, homework, tests and exams, project milestones, submission deadlines, school events, and school-year dates all have different details and reminder needs.
+
+LeoHub is planned as a personal overview that links back to the original information. It is not intended to replace official school systems.
 
 ## 3. Project Goals
 
-- Make everyday school life more manageable.
-- Simplify the organization of school assignments.
-- Improve communication between students.
-- Promote motivation for learning.
-- Create a central resource for school-related information.
+- Bring a student's upcoming tasks and dates into one personal view.
+- Distinguish date types and store the details that make each actionable.
+- Keep a direct link to the original source for each entry.
+- Start with reliable manual entry and opt-in reminders; evaluate integrations only when supported and authorized.
 
 ## 4. Target Audience
 
@@ -32,23 +33,26 @@ The platform is primarily aimed at students who want to organize their school li
 
 ## 6. Planned Features and Areas
 
-The current plan includes several possible areas:
+The initial scope focuses on school organization:
 
-- **Organization:** Support with school assignments and appointments.
-- **Submissions:** Overview and management of school submissions.
-- **Communication:** Opportunities for communication between students.
-- **Motivation:** Gamification elements that encourage regular learning habits.
-- **Ranking System:** A system for displaying and comparing progress.
-- **Notifications:** Support through reminders and notifications.
+- **Personal overview:** Today, the next seven days, and later, with filters by subject, date type, and status.
+- **Tasks and dates:** Homework, tests/exams, project milestones, submission deadlines, recurring activities, events, and school-year dates.
+- **Entry details:** Subject, start/deadline, recurrence, status, optional owner, notes, source system, and source link.
+- **Reminders:** Optional, user-configured reminders for upcoming dates.
+- **Source links:** Start with manual entry and links back to official systems. Consider imports only after confirming actual class usage, available interfaces, permissions, and consent.
 
-The exact implementation and scope of features will be determined during project development and may still change.
+Chat, leaderboards, grade management, and unapproved automatic imports are outside the initial MVP.
 
-## 7. Mind Map
+## 7. System Inventory and Validation
+
+The [public HTL Leonding intranet listing](https://moodle.htl-leonding.ac.at/) includes WebUntis, Moodle, Leo Wiki, File Transfer, and student webmail. The listing confirms that these services are offered, not that every class uses every service or uses it for the same purpose. The first project step is therefore to interview the target class and record the actual systems, the information found in each, and how dates are communicated.
+
+## 8. Mind Map
 
 Our current project plan is illustrated in the following mind map:
 
 ![LeoHub Mind Map](mindmap.png)
 
-## 8. Project Pitch
+## 9. Project Pitch
 
-Link to the Reveal.js project pitch: https://2627-3chif-wmc-syp-projects.github.io/LeoHub/
+The Reveal.js pitch outlines the system landscape, date categories, data model, MVP architecture, and implementation phases: https://2627-3chif-wmc-syp-projects.github.io/LeoHub/
